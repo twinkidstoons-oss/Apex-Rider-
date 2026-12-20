@@ -1,0 +1,8 @@
+{
+  "name": "Remix Apex Moto",
+  "description": "2.5D endless stunt bike arcade game with physics-based wheelies, flips, procedural canyon terrain, synthesized engine audio, and a customizable bike garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
